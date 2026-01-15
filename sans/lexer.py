@@ -48,9 +48,9 @@ class STARLexer(object):
     _re_data = re.compile(r"^data_(\S+)", re.IGNORECASE)
     _re_savestart = re.compile(r"^save_(\S+)", re.IGNORECASE)
     _re_saveend = re.compile(r"^save_", re.IGNORECASE)
-    _re_loop = re.compile("^loop_\s*$", re.IGNORECASE)
+    _re_loop = re.compile(r"^loop_\s*$", re.IGNORECASE)
     _re_stop = re.compile("^stop_", re.IGNORECASE)
-    _re_tag = re.compile("^_[_A-Za-z0-9]+[_.A-Za-z0-9%\-\]\[]+")
+    _re_tag = re.compile(r"^_[_A-Za-z0-9]+[_.A-Za-z0-9%\-\]\[]+")
 
     _re_bareword = re.compile(r"^[^\s\"';][^\s]*")
     _re_odquote = re.compile("^\"")

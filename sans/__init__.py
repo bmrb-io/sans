@@ -1,7 +1,11 @@
 #!/usr/bin/env python3 -u
 
+from importlib.metadata import version, PackageNotFoundError
 
-
+try:
+    __version__ = version("bmrb-sans")
+except PackageNotFoundError:
+    __version__ = "unknown"
 
 # suggested by one of the PEPs, probably doesn't work
 #
@@ -194,7 +198,7 @@ def quote(value, style=None, verbose=False):
     return buf
 
 
-__all__ = ["LONG_VALUE", "quote_style", "quote", "STARLexer",
+__all__ = ["__version__", "LONG_VALUE", "quote_style", "quote", "STARLexer",
            "ErrorHandler", "ContentHandler", "ContentHandler2",
            "parser", "parser2", "cifparser", "dicparser"]
 #

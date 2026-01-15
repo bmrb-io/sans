@@ -3,7 +3,6 @@ FILES:
 
 sans/   -- SANS parser package
    test.py -- SANS parsing example for NMR-STAR
-ciftest.py -- ditto, for mmCIF
 
 INSTALL:
 --------
